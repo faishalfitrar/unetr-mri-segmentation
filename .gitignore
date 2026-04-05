@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Dataset (jangan di-push ke repo — terlalu besar)
+Dataset/
+data/
+*.npy
+*.h5
+*.keras
+*.hdf5
+
+# Hasil training (opsional: bisa di-push jika ingin simpan)
+results/*.keras
+results/*.h5
+results/*.hdf5
+
+# Log
+*.csv
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
